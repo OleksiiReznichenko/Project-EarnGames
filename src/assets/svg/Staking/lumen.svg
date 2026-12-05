@@ -1,0 +1,8 @@
+<svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="lumen-bg" x1="6" y1="4" x2="40" y2="42" gradientUnits="userSpaceOnUse"><stop stop-color="#DCB45B"/><stop offset="1" stop-color="#8A2B9A"/></linearGradient></defs>
+<circle cx="22.5" cy="22.5" r="22.5" fill="url(#lumen-bg)"/>
+<circle cx="22.5" cy="22.5" r="6" fill="#F2F2F2"/>
+<g stroke="#F2F2F2" stroke-width="2.4" stroke-linecap="round">
+<path d="M22.5 8.5V12.5M22.5 32.5V36.5M8.5 22.5H12.5M32.5 22.5H36.5M12.6 12.6L15.4 15.4M29.6 29.6L32.4 32.4M12.6 32.4L15.4 29.6M29.6 15.4L32.4 12.6"/>
+</g>
+</svg>

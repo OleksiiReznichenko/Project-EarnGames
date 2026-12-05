@@ -1,0 +1,6 @@
+<svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="theta-bg" x1="6" y1="4" x2="40" y2="42" gradientUnits="userSpaceOnUse"><stop stop-color="#68FF21" stop-opacity="0.85"/><stop offset="1" stop-color="#160743"/></linearGradient></defs>
+<circle cx="22.5" cy="22.5" r="22.5" fill="url(#theta-bg)"/>
+<path d="M22.5 10.5L34.5 22.5L22.5 34.5L10.5 22.5L22.5 10.5Z" stroke="#F2F2F2" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M22.5 17L28 22.5L22.5 28L17 22.5L22.5 17Z" fill="#F2F2F2"/>
+</svg>

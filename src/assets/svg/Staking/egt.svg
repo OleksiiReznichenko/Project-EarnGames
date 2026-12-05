@@ -1,0 +1,6 @@
+<svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="egt-bg" x1="6" y1="4" x2="40" y2="42" gradientUnits="userSpaceOnUse"><stop stop-color="#9037D6"/><stop offset="1" stop-color="#0A1015"/></linearGradient></defs>
+<circle cx="22.5" cy="22.5" r="22.5" fill="url(#egt-bg)"/>
+<path d="M22.5 9.5L33.8 16V29L22.5 35.5L11.2 29V16L22.5 9.5Z" stroke="#DCB45B" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M22.5 16.5L28.2 19.75V26.25L22.5 29.5L16.8 26.25V19.75L22.5 16.5Z" fill="#DCB45B"/>
+</svg>

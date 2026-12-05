@@ -1,0 +1,98 @@
+import type { YoutubeVideoInfo } from '@/services/youtube/index';
+import owlImage from '@/assets/img/game/GamePageBanner.png';
+import cityImage from '@/assets/img/Leaderboard/stream.png';
+import cupImage from '@/assets/img/profile/tournament.png';
+
+// FICTIONAL VIDEO METADATA, STORED BY VIDEO ID
+export const videoFixtures: Record<string, YoutubeVideoInfo> = {
+    'owlrise-guide': {
+        channelTitle: 'Earn Games',
+        title: 'Owlrise: the first ten minutes',
+        viewCount: 18_400,
+        publishAt: '2022-10-12',
+        channelImage: '/img/GameCommentUser.png',
+        poster: owlImage,
+        platform: 'Recording',
+        description: 'A calm introduction to Owlrise. We look at the controls, choose the first guardian and play one full match on the northern island.',
+        topic: 'WEB 3.0',
+    },
+    'city-routes': {
+        channelTitle: 'mwoodo',
+        title: 'Five shortcuts through the night city',
+        viewCount: 9_750,
+        publishAt: '2022-11-08',
+        channelImage: '/img/GameCommentUser.png',
+        poster: cityImage,
+        platform: 'Recording',
+        description: 'Short routes that save time in Neon Rider. Every shortcut is shown twice, first at normal speed and then step by step.',
+        topic: 'WEB 3.0',
+    },
+    'cup-recap': {
+        channelTitle: 'Earn Games',
+        title: 'Weekend Cup recap',
+        viewCount: 4_120,
+        publishAt: '2022-11-27',
+        channelImage: '/img/GameCommentUser.png',
+        poster: cupImage,
+        platform: 'Recording',
+        description: 'The best moments of the Weekend Cup, the final table and a short comment from the winning team.',
+        topic: 'WEB 3.0',
+    },
+    'design-webinar': {
+        channelTitle: 'mwoodo',
+        title: 'Webinar: designers for designers',
+        viewCount: 6_300,
+        publishAt: '2022-12-12',
+        channelImage: '/img/GameCommentUser.png',
+        poster: owlImage,
+        platform: 'Recording',
+        description: 'A recorded talk about the interface of game platforms. How to plan a catalogue, where to place filters and why empty states matter.',
+        topic: 'UI/UX design',
+    },
+    'hud-review': {
+        channelTitle: 'Gohar',
+        title: 'Reading a game interface in one second',
+        viewCount: 2_980,
+        publishAt: '2022-11-16',
+        channelImage: '/img/GameCommentUser.png',
+        poster: cityImage,
+        platform: 'Recording',
+        description: 'A short review of HUD layouts from different genres and the rules that make them easy to read.',
+        topic: 'UI/UX design',
+    },
+    'vue-animations': {
+        channelTitle: 'mwoodo',
+        title: 'Scroll animations without surprises',
+        viewCount: 11_260,
+        publishAt: '2022-09-30',
+        channelImage: '/img/GameCommentUser.png',
+        poster: owlImage,
+        platform: 'Recording',
+        description: 'How to build a long animated page, keep the timeline readable and clean it up when the page is closed.',
+        topic: 'Develop',
+    },
+    'three-models': {
+        channelTitle: 'Gohar',
+        title: 'Preparing a 3D model for the web',
+        viewCount: 7_540,
+        publishAt: '2022-10-21',
+        channelImage: '/img/GameCommentUser.png',
+        poster: cityImage,
+        platform: 'Recording',
+        description: 'From a heavy scene to a light file. Materials, textures and animation clips explained with one simple model.',
+        topic: 'Develop',
+    },
+    'store-patterns': {
+        channelTitle: 'Earn Games',
+        title: 'Keeping the state of a game platform in order',
+        viewCount: 3_410,
+        publishAt: '2022-12-02',
+        channelImage: '/img/GameCommentUser.png',
+        poster: cupImage,
+        platform: 'Recording',
+        description: 'A practical talk about stores, shared data and the mistakes that appear when the same value lives in two places.',
+        topic: 'Develop',
+    },
+};
+
+export const DEFAULT_VIDEO_ID = 'design-webinar';
